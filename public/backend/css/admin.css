@@ -1,0 +1,12 @@
+.x_content .form-label-left .required {
+    color: red;
+}
+
+.x_content .form-label-left h4 {
+    font-weight: bold;
+}
+
+.main_container .site_title .logo_backend {
+    height: inherit;
+    margin-bottom: 10px;
+}
